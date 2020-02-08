@@ -24,6 +24,9 @@ Densigo okazas aŭtomate ĉe mia servilo. Mi iam parolu kun Matthieu, ĉu la ser
 
 Mi povas konverti tiun XLS-dosieron al JSON ene de kelkaj minutoj. Do vi povas sendi ĝin ĉiumonate, aŭ almenaŭ post grandaj/gravaj ŝanĝoj.
 
+# Flavigo de serĉrezultoj
+Mi ĵus finprogramis la flavigon de serĉrezultoj.
+
 # Fontoj
 https://telegramo.org/komputeko/sources.json
 Eblas facile aldoni pliajn fontojn al tiu dosiero. Mi jam aldonis unu por la nederlanda lingvo
@@ -31,6 +34,7 @@ Eblas facile aldoni pliajn fontojn al tiu dosiero. Mi jam aldonis unu por la ned
 Ĉu vi komprenas kiel mi strukturigis la dosieron? En la ligilo aperas "%1" en la ligiloj, tio estas anstataŭigata fare de la kodo per la vorto.
 
 # Subteno por la H-sistemo kaj la X-sistemo
+Oni nun povas serĉi per ĉapelliteroj, la X-sistemo kaj la H-sistemo. La enigo de la serĉujo ne estas aŭtomate konvertita de la X-sistemo al ĉapelliteroj, ĉar tio povus kaŭzi kelkajn problemojn pri serĉado de vortoj kiel "auxiliary". Mi pensas, ke la literkombinaĵo "aux" ankaŭ sufiĉe oftas en la franca.
 
 # Pri la germana
 https://telegramo.org/komputeko/#groesse
@@ -40,4 +44,6 @@ Kiam mi aldonis subtenon por la H-sistemo kaj la X-sistemo, mi ankaŭ aldonis io
 Ĉe la malnova paĝnomo mi kreis simplan skripton, kiu plusendas al la nova retadreso:
 https://telegramo.org/komputeko/index_eo.php?vorto=testing
 
-
+# Diversaĵoj
+* Hela/malhela reĝimo
+* La naviga breto nun estas fiksita supre de la retpaĝo, ankaŭ kiam oni rulumas malsupren.
