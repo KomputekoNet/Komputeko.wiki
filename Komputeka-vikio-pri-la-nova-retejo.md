@@ -8,7 +8,12 @@ https://telegramo.org/komputeko
 # Defaŭltaj lingvoj
 Kiam oni unuafoje iras al la retejo: en la lingvo-filtrilo aŭtomate elektiĝas Esperanto, la angla kaj la 3 unuaj preferataj lingvoj de oniaj retumilaj agordoj. Kiam oni ŝanĝas tiujn agordojn, ili estas konservitaj.
 
-Mi igis Esperanton kaj la anglan defaŭltaj, ĉar por ili ekzistas la plej granda datumbazo, kaj ĉar ili verŝajne estas la plej uzataj
+Mi igis Esperanton kaj la anglan defaŭltaj, ĉar por ili ekzistas la plej granda datumbazo, kaj ĉar ili verŝajne estas la plej uzataj.
+
+Lingvo-filtrilo estas programita tiel, ke ĝi konservas la laste elektitajn lingvojn por la sekva paĝo-vizito.
+
+# Serĉujo ricevas fokuson
+Funkcias kiam oni uzas komputilon. Kiam oni aliras la paĝon per Android, la serĉujo aŭtomate ricevas fokuson, sed la klavaro ne aperas. Do oni ne povas tuj ektajpi. Teĥnike ne eblas tuj montri ankaŭ la klavaron; ankaŭ en iOS ne eblas tio.
 
 # Datumbazo
 Loke ĉe Yves: XLS-dosiero, kiun li ĝis nun redaktis sur loka komputilo per Excel.
@@ -18,6 +23,12 @@ Sur la servilo: https://telegramo.org/komputeko/data.json
 Densigo okazas aŭtomate ĉe mia servilo. Mi iam parolu kun Matthieu, ĉu la servilo de E@I ankaŭ subtenas tion. Verŝajne jes.
 
 Mi povas konverti tiun XLS-dosieron al JSON ene de kelkaj minutoj. Do vi povas sendi ĝin ĉiumonate, aŭ almenaŭ post grandaj/gravaj ŝanĝoj.
+
+# Fontoj
+https://telegramo.org/komputeko/sources.json
+Eblas facile aldoni pliajn fontojn al tiu dosiero. Mi jam aldonis unu por la nederlanda lingvo
+
+Ĉu vi komprenas kiel mi strukturigis la dosieron? En la ligilo aperas "%1" en la ligiloj, tio estas anstataŭigata fare de la kodo per la vorto.
 
 # Subteno por la H-sistemo kaj la X-sistemo
 
