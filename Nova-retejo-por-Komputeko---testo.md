@@ -1,0 +1,32 @@
+Bonvenon al la Komputeko-vikio!
+
+Ĉi tie ni aldonos teknikajn informojn pri la nova Komputeko-retejo, kiun kreas Robin por Yves.
+
+# URL de la provretejo
+https://telegramo.org/komputeko
+
+# Defaŭltaj lingvoj
+Kiam oni unuafoje iras al la retejo: en la lingvo-filtrilo aŭtomate elektiĝas Esperanto, la angla kaj la 3 unuaj preferataj lingvoj de oniaj retumilaj agordoj. Kiam oni ŝanĝas tiujn agordojn, ili estas konservitaj.
+
+Mi igis Esperanton kaj la anglan defaŭltaj, ĉar por ili ekzistas la plej granda datumbazo, kaj ĉar ili verŝajne estas la plej uzataj
+
+# Datumbazo
+Loke ĉe Yves: XLS-dosiero, kiun li ĝis nun redaktis sur loka komputilo per Excel.
+
+Sur la servilo: https://telegramo.org/komputeko/data.json
+Ĉio estas en ĉi tiu granda dosiero. Post unu elŝuto, ĝi estas konservita en la kaŝmemoro. 
+Densigo okazas aŭtomate ĉe mia servilo. Mi iam parolu kun Matthieu, ĉu la servilo de E@I ankaŭ subtenas tion. Verŝajne jes.
+
+Mi povas konverti tiun XLS-dosieron al JSON ene de kelkaj minutoj. Do vi povas sendi ĝin ĉiumonate, aŭ almenaŭ post grandaj/gravaj ŝanĝoj.
+
+# Subteno por la H-sistemo kaj la X-sistemo
+
+# Pri la germana
+https://telegramo.org/komputeko/#groesse
+Kiam mi aldonis subtenon por la H-sistemo kaj la X-sistemo, mi ankaŭ aldonis ion por la germana lingvo. La sistemo estas relative facile etendebla por aliaj lingvoj, kiuj havas oftajn alternativajn ortografiojn. Atentu: funkcias nur kiam oni ŝatas la germanan kiel ŝerclingvon.
+
+# Plusendado por la ViVo-vortaro de Bart Demeyere:
+Ĉe la malnova paĝnomo mi kreis simplan skripton, kiu plusendas al la nova retadreso:
+https://telegramo.org/komputeko/index_eo.php?vorto=testing
+
+
