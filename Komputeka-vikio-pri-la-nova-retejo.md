@@ -3,7 +3,7 @@ Bonvenon al la Komputeko-vikio!
 Ĉi tie ni aldonos teknikajn informojn pri la nova Komputeko-retejo, kiun kreas Robin por Yves.
 
 # URL de la provretejo
-https://telegramo.org/komputeko
+https://telegramo.org/komputeko/
 
 # Defaŭltaj lingvoj
 Kiam oni unuafoje iras al la retejo: en la lingvo-filtrilo aŭtomate elektiĝas Esperanto, la angla kaj la 3 unuaj preferataj lingvoj de oniaj retumilaj agordoj. Kiam oni ŝanĝas tiujn agordojn, ili estas konservitaj.
@@ -38,7 +38,7 @@ Oni nun povas serĉi per ĉapelliteroj, la X-sistemo kaj la H-sistemo. La enigo 
 
 # Pri la germana
 https://telegramo.org/komputeko/#groesse
-Kiam mi aldonis subtenon por la H-sistemo kaj la X-sistemo, mi ankaŭ aldonis ion por la germana lingvo. La sistemo estas relative facile etendebla por aliaj lingvoj, kiuj havas oftajn alternativajn ortografiojn. Atentu: funkcias nur kiam oni ŝatas la germanan kiel ŝerclingvon.
+Kiam mi aldonis subtenon por la H-sistemo kaj la X-sistemo, mi ankaŭ aldonis ion por la germana lingvo. La sistemo estas relative facile etendebla por aliaj lingvoj, kiuj havas oftajn alternativajn ortografiojn. Atentu: funkcias nur kiam oni ŝaltas la germanan kiel ŝerclingvon.
 
 # Plusendado por la ViVo-vortaro de Bart Demeyere:
 Ĉe la malnova paĝnomo mi kreis simplan skripton, kiu plusendas al la nova retadreso:
