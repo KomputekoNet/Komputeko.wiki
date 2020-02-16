@@ -28,8 +28,14 @@ Mi povas konverti tiun XLS-dosieron al JSON ene de kelkaj minutoj. Do vi povas s
 Mi ĵus finprogramis la flavigon de serĉrezultoj.
 
 # Fontoj
-https://telegramo.org/komputeko/sources.json
-Eblas facile aldoni pliajn fontojn al tiu dosiero. Mi jam aldonis unu por la nederlanda lingvo
+Eblas facile aldoni pliajn fontojn al Komputeko. Yves jam aldonis unu por la nederlanda lingvo.
+
+La fontoj troviĝas en aparta folio. Ĝi havas plurajn kolumnojn:
+1. La unua kolumno enhavas lingvo-kodon (eo, nl, fr, ktp).
+2. La dua kolumno enhavas la nomon de la fonto, ĝi estu unika ene de tiu lingvo.
+3. En la tria kolumno aperas priskribo, ĝi aperas ĉe la retejo.
+4. En la kvara kolumno enhavas ligilon al la retejo de tiu fonto, ĝi estas uzata en la paĝo kun la superrigardo pri fontoj.
+5. En la kvina kolumno aperas ligilon uzatan por serĉi. En ĝi oni povas uzi du variablojn: %1 kaj %2. %1 estas anstataŭigita de la termino mem. %2 estas variablo uzata nur por kelkaj fontoj (KompLeks kaj ReVo). Tiu variablo estas konservita por ĉiu termino en la terminoj-folio.
 
 Ĉu vi komprenas kiel mi strukturigis la dosieron? En la ligilo aperas "%1" en la ligiloj, tio estas anstataŭigata fare de la kodo per la vorto.
 
